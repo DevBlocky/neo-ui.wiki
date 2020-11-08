@@ -1,6 +1,4 @@
-# API Reference
-
-This page contains references to all functions or methods that are able to be called externally. Internal handlers and methods will not be listed here since they are not relevant to developers looking to use this resource.
+This page serves as a basic documentation to all of the methods, functions, and objects that are used when interacting with the `neo-ui` script. If this is your first time using `neo-ui`, it is **highly** recommended to read the [Getting Started](#TODO) article before this.
 
 ---
 
